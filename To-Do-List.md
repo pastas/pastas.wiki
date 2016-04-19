@@ -6,4 +6,5 @@ On this page a simple to do list is maintained of features that need to be added
 - Store parameters values in Tseries objects after calibration
 - Add objective functions for optimisation
 - Determine initial parameters and boundaries
+- Calculate diagnostic statistics
 - Provide documentation
