@@ -1,0 +1,7 @@
+On this page a simple to do list is maintained of features that need to be added to gwtsa in the first stage of the development.
+
+**To Do List:**
+- Store parameters values in Tseries objects after calibration
+- Add objective functions for optimisation
+- Determine initial parameters and boundaries
+- Provide documentation
