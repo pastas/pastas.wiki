@@ -1,0 +1,1 @@
+This page describes what steps need to be taken to add a response function to gwtsa model.
