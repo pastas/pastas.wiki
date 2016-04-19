@@ -1,4 +1,6 @@
-On this page a simple to do list is maintained of features that need to be added to gwtsa in the first stage of the development.
+On this page a simple to do list is maintained of features that need to be added to gwtsa in the first stage of the development. Bug reports and other issues that need quick resolving go here: https://github.com/gwtsa/gwtsa/issues
+
+
 
 **To Do List:**
 - Store parameters values in Tseries objects after calibration
